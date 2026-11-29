@@ -1,130 +1,1100 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Resetnic Damian – Sales Consultant</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101a32">
+
+<title>Resetnic Damian | Professional Profile</title>
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,700;12..96,800&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
 <style>
-:root{
-  --bg:#eef1f6; --surface:#ffffff; --ink:#16213a; --muted:#56607a; --line:#d3d9e6; --accent:#2f4bff; --accent-ink:#ffffff;
-  --head:"Bricolage Grotesque","Helvetica Neue",Arial,sans-serif;
-  --body:"Newsreader",Georgia,"Times New Roman",serif;
-  box-sizing:border-box;
-  padding-top:env(safe-area-inset-top,0px);
-  padding-bottom:env(safe-area-inset-bottom,0px);
+:root {
+    --navy: #101a32;
+    --navy-light: #1b2948;
+    --blue: #4565f5;
+    --blue-light: #edf0ff;
+    --text: #202b42;
+    --muted: #68748b;
+    --border: #e4e8f0;
+    --background: #f3f5f9;
+    --white: #ffffff;
+
+    --heading: "Manrope", sans-serif;
+    --body: "DM Sans", sans-serif;
 }
-@media (prefers-color-scheme:dark){
-  :root:not([data-theme="light"]){--bg:#0e1424;--surface:#161e33;--ink:#e8ecf7;--muted:#9aa5c2;--line:#2a3452;--accent:#8ea0ff;--accent-ink:#0e1424}
+
+* {
+    box-sizing: border-box;
 }
-:root[data-theme="dark"]{--bg:#0e1424;--surface:#161e33;--ink:#e8ecf7;--muted:#9aa5c2;--line:#2a3452;--accent:#8ea0ff;--accent-ink:#0e1424}
-html{scroll-padding-top:env(safe-area-inset-top,0px);height:100%}
-*,*::before,*::after{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:1.125rem;line-height:1.6}
-a{color:inherit;text-decoration-color:var(--accent);text-underline-offset:3px}
-a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:2px}
-.page{max-width:1080px;margin:0 auto;padding:clamp(1.25rem,4vw,3.5rem);display:grid;grid-template-columns:300px 1fr;gap:clamp(2rem,6vw,5rem)}
-aside{position:sticky;top:2rem;align-self:start}
-h1{font-family:var(--head);font-weight:800;font-size:clamp(2.6rem,6vw,3.6rem);line-height:.98;letter-spacing:-.03em;margin:0 0 .6rem}
-.role{font-family:var(--head);font-weight:700;font-size:1.1rem;color:var(--accent);margin:0 0 1.5rem}
-.facts{list-style:none;margin:0 0 1.75rem;padding:0;font-size:1rem;color:var(--muted)}
-.facts li{padding:.45rem 0;border-top:1px solid var(--line)}
-.facts li:last-child{border-bottom:1px solid var(--line)}
-.btns{display:flex;gap:.6rem;flex-wrap:wrap}
-.btn{font:700 .95rem var(--head);padding:.7rem 1.1rem;border-radius:6px;border:2px solid var(--accent);background:var(--accent);color:var(--accent-ink);cursor:pointer;text-decoration:none}
-.btn.alt{background:transparent;color:var(--ink);border-color:var(--line)}
-.btn:hover{border-color:var(--ink)}
-h2{font-family:var(--head);font-weight:800;font-size:1.6rem;letter-spacing:-.02em;margin:0 0 1.25rem}
-section{margin-bottom:3.25rem}
-.lead{font-size:1.4rem;line-height:1.5;margin:0}
-.job{display:grid;grid-template-columns:7.5rem 1fr;gap:1rem;padding:1.25rem 0;border-top:1px solid var(--line)}
-.job:last-child{border-bottom:1px solid var(--line)}
-.when{font-family:var(--head);font-size:.95rem;color:var(--muted);padding-top:.2rem}
-h3{font-family:var(--head);font-size:1.2rem;font-weight:700;margin:0 0 .1rem}
-.org{color:var(--muted);margin:0 0 .6rem;font-style:italic}
-.job ul{margin:0;padding-left:1.1rem}
-.job li{margin-bottom:.3rem}
-.tags{display:flex;flex-wrap:wrap;gap:.5rem;list-style:none;margin:0;padding:0}
-.tags li{font:500 .95rem var(--head);padding:.35rem .8rem;border:1px solid var(--line);background:var(--surface);border-radius:999px}
-@media (max-width:760px){
-  .page{grid-template-columns:1fr}
-  aside{position:static}
-  .job{grid-template-columns:1fr;gap:.2rem}
+
+html {
+    scroll-behavior: smooth;
 }
-@media print{
-  :root{--bg:#fff;--surface:#fff;--ink:#111;--muted:#444;--line:#bbb;--accent:#1a2fb3}
-  .btns{display:none}
-  aside{position:static}
-  .page{padding:0}
+
+body {
+    margin: 0;
+    padding: 45px 20px;
+    background: var(--background);
+    color: var(--text);
+    font-family: var(--body);
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+button {
+    font: inherit;
+}
+
+.resume {
+    max-width: 1120px;
+    margin: auto;
+    background: var(--white);
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 20px 70px rgba(23, 37, 67, .09);
+    display: grid;
+    grid-template-columns: 330px 1fr;
+}
+
+/* SIDEBAR */
+
+.sidebar {
+    background: var(--navy);
+    color: white;
+    padding: 48px 35px;
+    position: relative;
+}
+
+.sidebar::before {
+    content: "";
+    position: absolute;
+    top: -130px;
+    right: -150px;
+    width: 330px;
+    height: 330px;
+    border-radius: 50%;
+    border: 1px solid rgba(255,255,255,.07);
+    pointer-events: none;
+}
+
+.sidebar::after {
+    content: "";
+    position: absolute;
+    top: -85px;
+    right: -105px;
+    width: 240px;
+    height: 240px;
+    border-radius: 50%;
+    border: 1px solid rgba(255,255,255,.07);
+    pointer-events: none;
+}
+
+.profile-label {
+    display: inline-block;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #9eafff;
+    margin-bottom: 25px;
+}
+
+.name {
+    font-family: var(--heading);
+    font-size: 39px;
+    font-weight: 800;
+    line-height: 1.12;
+    letter-spacing: -1.8px;
+    margin: 0 0 16px;
+    position: relative;
+}
+
+.role {
+    color: #aebdff;
+    font-family: var(--heading);
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 1.6;
+    margin-bottom: 35px;
+}
+
+.sidebar-divider {
+    height: 1px;
+    background: rgba(255,255,255,.13);
+    margin: 28px 0;
+}
+
+.side-heading {
+    font-family: var(--heading);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1.8px;
+    text-transform: uppercase;
+    color: #9eafff;
+    margin-bottom: 17px;
+}
+
+.contact-item {
+    display: flex;
+    gap: 12px;
+    align-items: flex-start;
+    margin-bottom: 17px;
+    font-size: 12px;
+    color: #d5dbea;
+    overflow-wrap: anywhere;
+}
+
+.contact-icon {
+    color: #9eafff;
+    font-size: 15px;
+    min-width: 17px;
+}
+
+.contact-item a:hover {
+    color: white;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.language-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 11px 0;
+    border-bottom: 1px solid rgba(255,255,255,.12);
+    font-size: 13px;
+}
+
+.language-item:last-child {
+    border-bottom: none;
+}
+
+.language-level {
+    font-size: 10px;
+    color: #aebdff;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: .6px;
+}
+
+.sidebar-note {
+    margin-top: 45px;
+    padding: 17px;
+    border: 1px solid rgba(255,255,255,.13);
+    border-radius: 8px;
+    background: rgba(255,255,255,.04);
+    font-size: 11px;
+    line-height: 1.8;
+    color: #b7c2d9;
+}
+
+/* MAIN CONTENT */
+
+.content {
+    padding: 52px 53px;
+    min-width: 0;
+}
+
+.topline {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 45px;
+}
+
+.document-label {
+    color: var(--muted);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.document-line {
+    width: 65px;
+    height: 3px;
+    background: var(--blue);
+    border-radius: 5px;
+}
+
+section {
+    margin-bottom: 43px;
+}
+
+.section-header {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    margin-bottom: 22px;
+}
+
+.section-number {
+    width: 31px;
+    height: 31px;
+    border-radius: 7px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--blue-light);
+    color: var(--blue);
+    font-family: var(--heading);
+    font-weight: 800;
+    font-size: 11px;
+    flex-shrink: 0;
+}
+
+h2 {
+    font-family: var(--heading);
+    font-size: 17px;
+    font-weight: 800;
+    letter-spacing: -.3px;
+    margin: 0;
+    color: var(--navy);
+}
+
+.section-line {
+    height: 1px;
+    flex: 1;
+    background: var(--border);
+}
+
+p {
+    margin: 0 0 13px;
+}
+
+.intro {
+    font-family: var(--heading);
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 1.55;
+    letter-spacing: -.5px;
+    color: var(--navy);
+    margin-bottom: 16px;
+}
+
+.description {
+    font-size: 13px;
+    line-height: 1.9;
+    color: var(--muted);
+}
+
+.highlight {
+    color: var(--blue);
+    font-weight: 700;
+}
+
+/* EXPERIENCE */
+
+.timeline {
+    position: relative;
+    padding-left: 20px;
+    border-left: 2px solid var(--border);
+    margin-left: 5px;
+}
+
+.experience {
+    position: relative;
+    padding-bottom: 10px;
+}
+
+.experience::before {
+    content: "";
+    position: absolute;
+    left: -27px;
+    top: 5px;
+    width: 10px;
+    height: 10px;
+    background: var(--blue);
+    border: 3px solid white;
+    outline: 1px solid var(--blue);
+    border-radius: 50%;
+}
+
+.date {
+    color: var(--blue);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-bottom: 7px;
+}
+
+.job-title {
+    font-family: var(--heading);
+    font-size: 16px;
+    font-weight: 800;
+    color: var(--navy);
+    line-height: 1.5;
+    margin-bottom: 4px;
+}
+
+.company {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--muted);
+    margin-bottom: 16px;
+}
+
+.experience-description {
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 1.85;
+    margin-bottom: 15px;
+}
+
+.responsibilities {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.responsibilities li {
+    position: relative;
+    padding-left: 18px;
+    margin-bottom: 10px;
+    font-size: 12px;
+    line-height: 1.8;
+    color: #56627a;
+}
+
+.responsibilities li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 9px;
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: var(--blue);
+}
+
+/* EDUCATION */
+
+.education-card {
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    padding: 19px;
+    background: #fafbfe;
+}
+
+.education-title {
+    font-family: var(--heading);
+    font-size: 14px;
+    font-weight: 800;
+    color: var(--navy);
+    margin-bottom: 5px;
+}
+
+.education-description {
+    font-size: 12px;
+    color: var(--muted);
+    line-height: 1.7;
+}
+
+.education-status {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 4px 9px;
+    border-radius: 4px;
+    background: #edf0f5;
+    color: #68748b;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: .8px;
+    text-transform: uppercase;
+}
+
+/* SKILLS */
+
+.skill-group {
+    margin-bottom: 20px;
+}
+
+.skill-heading {
+    font-family: var(--heading);
+    font-size: 12px;
+    font-weight: 800;
+    color: var(--navy);
+    margin-bottom: 11px;
+}
+
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.skill {
+    padding: 7px 11px;
+    border: 1px solid var(--border);
+    border-radius: 5px;
+    background: white;
+    font-size: 10px;
+    font-weight: 600;
+    color: #526079;
+    transition: .2s ease;
+}
+
+.skill:hover {
+    border-color: var(--blue);
+    color: var(--blue);
+    background: var(--blue-light);
+}
+
+/* STRENGTHS */
+
+.strengths {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 11px;
+}
+
+.strength {
+    padding: 14px;
+    background: #f7f8fc;
+    border: 1px solid var(--border);
+    border-radius: 7px;
+}
+
+.strength-title {
+    font-family: var(--heading);
+    font-size: 11px;
+    font-weight: 800;
+    color: var(--navy);
+    margin-bottom: 4px;
+}
+
+.strength-description {
+    font-size: 10px;
+    color: var(--muted);
+    line-height: 1.65;
+}
+
+/* FOOTER */
+
+.footer {
+    border-top: 1px solid var(--border);
+    padding-top: 20px;
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    color: #8993a7;
+    font-size: 9px;
+    letter-spacing: .5px;
+    text-transform: uppercase;
+    font-weight: 700;
+}
+
+.actions {
+    max-width: 1120px;
+    margin: 20px auto 0;
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+}
+
+.action-button {
+    border: none;
+    background: var(--navy);
+    color: white;
+    padding: 12px 19px;
+    border-radius: 6px;
+    font-family: var(--heading);
+    font-size: 11px;
+    font-weight: 800;
+    cursor: pointer;
+    transition: .2s ease;
+}
+
+.action-button:hover {
+    background: var(--blue);
+    transform: translateY(-2px);
+}
+
+.action-button.secondary {
+    background: white;
+    color: var(--navy);
+    border: 1px solid var(--border);
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 850px) {
+    body {
+        padding: 20px 12px;
+    }
+
+    .resume {
+        grid-template-columns: 260px 1fr;
+    }
+
+    .sidebar {
+        padding: 35px 25px;
+    }
+
+    .content {
+        padding: 38px 30px;
+    }
+
+    .name {
+        font-size: 32px;
+    }
+}
+
+@media(max-width: 650px) {
+    body {
+        padding: 0;
+        background: white;
+    }
+
+    .resume {
+        display: block;
+        border-radius: 0;
+        box-shadow: none;
+    }
+
+    .sidebar {
+        padding: 38px 27px;
+    }
+
+    .content {
+        padding: 38px 25px;
+    }
+
+    .topline {
+        margin-bottom: 35px;
+    }
+
+    .strengths {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .actions {
+        padding: 15px;
+        background: var(--background);
+    }
+}
+
+/* PRINT / PDF */
+
+@media print {
+    @page {
+        size: A4;
+        margin: 0;
+    }
+
+    body {
+        padding: 0;
+        background: white;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+    }
+
+    .resume {
+        width: 100%;
+        max-width: none;
+        border-radius: 0;
+        box-shadow: none;
+        grid-template-columns: 29% 71%;
+    }
+
+    .sidebar {
+        padding: 35px 24px;
+    }
+
+    .content {
+        padding: 38px 34px;
+    }
+
+    .name {
+        font-size: 31px;
+    }
+
+    .actions {
+        display: none !important;
+    }
+
+    section {
+        break-inside: avoid;
+    }
+
+    .skill:hover {
+        background: white;
+    }
+
+    a {
+        text-decoration: none;
+    }
 }
 </style>
 </head>
+
 <body>
-<div class="page">
-  <aside>
-    <h1>Resetnic Damian</h1>
-    <p class="role"></p>
-    <ul class="facts">
-      <li>Born 14 March 2008</li>
-      <li>+37360833794</li>
-      <li><a href="mailto:damatan143@gmail.com">damatan143@gmail.com</a></li>
-      <li>Romanian: native</li>
-      <li>English: B2</li>
-      <li>Russian: basic</li>
-    </ul>
-    <div class="btns">
-      <a class="btn" href="mailto:damatan143@gmail.com">Email me</a>
-      <button class="btn alt" type="button" onclick="window.print()">Save as PDF</button>
-    </div>
-  </aside>
 
-  <main>
-    <section>
-      <h2>About</h2>
-      <p class="lead">I’m a sociable, responsible and punctual person.</p>
-      <p>I enjoy talking to people and helping them find the right product. I’m very interested in technology.</p>
-      <p>I learn quickly, stay calm when its busy, and take ownership of my tasks. I work well in a team, I’m patient with customers, and I always arrive on time.</p>
-    </section>
+<div class="resume">
 
-    <section>
-      <h2>Experience</h2>
-      <article class="job">
-        <div class="when">Nov 2024 – Oct 2025</div>
-        <div>
-          <h3>Data Validation Operator, then Assistant Designer</h3>
-          <p class="org">SEMAGRSTOC SRL (with some breaks)</p>
-          <ul>
-            <li>Started as a data validation operator on a work placement.</li>
-            <li>After showing I could handle the work, I was trusted to assist the designer.</li>
-            <li>Created road projects in AutoCAD.</li>
-            <li>Built various 3D models in Blender.</li>
-          </ul>
+    <!-- SIDEBAR -->
+
+    <aside class="sidebar">
+
+        <div class="profile-label">Professional Profile</div>
+
+        <h1 class="name">
+            Resetnic<br>
+            Damian
+        </h1>
+
+        <p class="role">
+            Aspiring Sales Consultant<br>
+            Technology & Customer Experience
+        </p>
+
+        <div class="sidebar-divider"></div>
+
+        <div class="side-heading">Contact Information</div>
+
+        <div class="contact-item">
+            <span class="contact-icon">⌖</span>
+            <span>Republic of Moldova</span>
         </div>
-      </article>
-    </section>
 
-    <section>
-      <h2>Education</h2>
-      <article class="job">
-        <div class="when">Unfinished</div>
-        <div>
-          <h3>Vocational School No. 10</h3>
-          <p class="org">Studies not completed</p>
+        <div class="contact-item">
+            <span class="contact-icon">☎</span>
+            <a href="tel:+37360833794">+373 608 33794</a>
         </div>
-      </article>
-    </section>
 
-    <section>
-      <h2>Skills</h2>
-      <ul class="tags">
-        <li>3D modeling</li><li>Blender</li><li>AutoCAD</li><li>Customer service</li>
-        <li>Product knowledge: consumer electronics</li><li>Sales and product advice</li><li>Communication</li>
-        <li>Teamwork</li><li>Problem solving</li><li>Quick learner</li><li>Punctuality</li>
-      </ul>
-    </section>
-  </main>
+        <div class="contact-item">
+            <span class="contact-icon">✉</span>
+            <a href="mailto:damatan143@gmail.com">
+                damatan143@gmail.com
+            </a>
+        </div>
+
+        <div class="contact-item">
+            <span class="contact-icon">◷</span>
+            <span>14 March 2008</span>
+        </div>
+
+        <div class="sidebar-divider"></div>
+
+        <div class="side-heading">Languages</div>
+
+        <div class="language-item">
+            <span>Romanian</span>
+            <span class="language-level">Native</span>
+        </div>
+
+        <div class="language-item">
+            <span>English</span>
+            <span class="language-level">B2</span>
+        </div>
+
+        <div class="language-item">
+            <span>Russian</span>
+            <span class="language-level">Basic</span>
+        </div>
+
+        <div class="sidebar-divider"></div>
+
+        <div class="side-heading">Professional Focus</div>
+
+        <div class="contact-item">
+            <span class="contact-icon">◆</span>
+            <span>Customer engagement</span>
+        </div>
+
+        <div class="contact-item">
+            <span class="contact-icon">◆</span>
+            <span>Consumer technology</span>
+        </div>
+
+        <div class="contact-item">
+            <span class="contact-icon">◆</span>
+            <span>Technical problem solving</span>
+        </div>
+
+        <div class="contact-item">
+            <span class="contact-icon">◆</span>
+            <span>Digital design tools</span>
+        </div>
+
+        <div class="sidebar-note">
+            Focused on continuous development,
+            professional communication and
+            delivering a positive customer experience
+            through a structured and responsible
+            approach to work.
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+
+    <main class="content">
+
+        <div class="topline">
+            <span class="document-label">
+                Curriculum Vitae / 2026
+            </span>
+            <div class="document-line"></div>
+        </div>
+
+
+        <!-- PROFILE -->
+
+        <section>
+
+            <div class="section-header">
+                <div class="section-number">01</div>
+                <h2>Professional Summary</h2>
+                <div class="section-line"></div>
+            </div>
+
+            <p class="intro">
+                Motivated, adaptable and technology-oriented
+                individual with a strong interest in sales,
+                customer relations and consumer electronics.
+            </p>
+
+            <p class="description">
+                I consider effective communication, professional
+                integrity and a customer-focused mindset essential
+                components of successful business interactions.
+                I enjoy engaging with people, understanding their
+                needs and helping them identify suitable products
+                and solutions.
+            </p>
+
+            <p class="description">
+                My previous professional experience has provided
+                exposure to structured working environments,
+                data validation procedures and technical design
+                workflows. Through these responsibilities, I have
+                developed an appreciation for accuracy, attention
+                to detail, task ownership and consistent execution.
+            </p>
+
+            <p class="description">
+                I bring a proactive learning attitude, adaptability
+                and an organised approach to new responsibilities.
+                I am particularly interested in the intersection
+                of technology and customer experience, where
+                product understanding, interpersonal communication
+                and problem-solving contribute to effective service
+                delivery.
+            </p>
+
+        </section>
+
+
+        <!-- EXPERIENCE -->
+
+        <section>
+
+            <div class="section-header">
+                <div class="section-number">02</div>
+                <h2>Professional Experience</h2>
+                <div class="section-line"></div>
+            </div>
+
+            <div class="timeline">
+
+                <article class="experience">
+
+                    <div class="date">
+                        November 2024 — October 2025
+                    </div>
+
+                    <h3 class="job-title">
+                        Data Validation Operator
+                        <br>
+                        & Assistant Designer
+                    </h3>
+
+                    <div class="company">
+                        SEMAGRSTOC SRL
+                    </div>
+
+                    <p class="experience-description">
+                        Progressed from an initial work placement
+                        in data validation into an assistant
+                        designer role, gaining exposure to both
+                        data-oriented operational processes and
+                        technical design activities.
+                    </p>
+
+                    <ul class="responsibilities">
+
+                        <li>
+                            Performed data validation activities,
+                            working with structured information
+                            and maintaining attention to accuracy
+                            and consistency.
+                        </li>
+
+                        <li>
+                            Developed familiarity with professional
+                            workflows, task management and the
+                            importance of maintaining reliable
+                            operational standards.
+                        </li>
+
+                        <li>
+                            Transitioned into an assistant designer
+                            position after demonstrating the ability
+                            to handle assigned responsibilities.
+                        </li>
+
+                        <li>
+                            Assisted with the development of road
+                            infrastructure projects using AutoCAD,
+                            working within a technical drafting
+                            environment.
+                        </li>
+
+                        <li>
+                            Created and developed various
+                            three-dimensional models using Blender,
+                            gaining practical experience in digital
+                            modelling and visual design.
+                        </li>
+
+                        <li>
+                            Adapted to different responsibilities
+                            and software environments while
+                            maintaining a focus on task completion
+                            and technical accuracy.
+                        </li>
+
+                    </ul>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- EDUCATION -->
+
+        <section>
+
+            <div class="section-header">
+                <div class="section-number">03</div>
+                <h2>Education</h2>
+                <div class="section-line"></div>
+            </div>
+
+            <div class="education-card">
+
+                <h3 class="education-title">
+                    Vocational School No. 10
+                </h3>
+
+                <p class="education-description">
+                    Undertook vocational education with exposure
+                    to a structured learning environment and
+                    professional development.
+                </p>
+
+                <span class="education-status">
+                    Studies not completed
+                </span>
+
+            </div>
+
+        </section>
+
+
+        <!-- TECHNICAL SKILLS -->
+
+        <section>
+
+            <div class="section-header">
+                <div class="section-number">04</div>
+                <h2>Technical Competencies</h2>
+                <div class="section-line"></div>
+            </div>
+
+            <div class="skill-group">
+
+                <div class="skill-heading">
+                    Design & Technical Software
+                </div>
+
+                <div class="skills">
+                    <span class="skill">AutoCAD</span>
+                    <span class="skill">Blender</span>
+                    <span class="skill">3D Modelling</span>
+                    <span class="skill">Digital Design</span>
+                    <span class="skill">Technical Drafting</span>
+                    <span class="skill">3D Visualisation</span>
+                </div>
+
+            </div>
+
+            <div class="skill-group">
+
+                <div class="skill-heading">
+                    Sales & Customer Relations
+                </div>
+
+                <div class="skills">
+                    <span class="skill">Customer Service</span>
+                    <span class="skill">Product Advice</span>
+                    <span class="skill">Consumer Electronics</span>
+                    <span class="skill">Customer Communication</span>
+                    <span class="skill">Product Understanding</span>
+                    <span class="skill">Interpersonal Skills</span>
+                </div>
+
+            </div>
+
+            <div class="skill-group">
+
+                <div class="skill-heading">
+                    Professional & Operational Skills
+                </div>
+
+                <div class="skills">
+                    <span class="skill">Data Validation</span>
+                    <span class="skill">Attention to Detail</span>
+                    <span class="skill">Problem Solving</span>
+                    <span class="skill">Task Management</span>
+                    <span class="skill">Workflow Adaptability</span>
+                    <span class="skill">Digital Literacy</span>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- PROFESSIONAL STRENGTHS -->
+
+        <section>
+
+            <div class="section-header">
+                <div class="section-number">05</div>
+                <h2>Professional Attributes</h2>
+                <div class="section-line"></div>
+            </div>
+
+            <div class="strengths">
+
+                <div class="strength">
+                    <div class="strength-title">
+                        Communication
+                    </div>
+                    <p class="strength-description">
+                        Comfortable interacting with different
+                        people and communicating information
+                        clearly and professionally.
+                    </p>
+                </div>
+
+                <div class="strength">
+                    <div class="strength-title">
+                        Adaptability
+                    </div>
+                    <p class="strength-description">
+                        Able to adjust to changing responsibilities,
+                        unfamiliar tasks and different working
+                        environments.
+                    </p>
+                </div>
+
+                <div class="strength">
+                    <div class="strength-title">
+                        Accountability
+                    </div>
+                    <p class="strength-description">
+                        Values punctuality, responsibility
+                        and consistent completion of assigned
+                        tasks.
+                    </p>
+                </div>
+
+                <div class="strength">
+                    <div class="strength-title">
+                        Continuous Learning
+                    </div>
+                    <p class="strength-description">
+                        Demonstrates curiosity and willingness
+                        to develop new technical and professional
+                        competencies.
+                    </p>
+                </div>
+
+                <div class="strength">
+                    <div class="strength-title">
+                        Team Collaboration
+                    </div>
+                    <p class="strength-description">
+                        Works cooperatively with others and
+                        understands the importance of shared
+                        objectives.
+                    </p>
+                </div>
+
+                <div class="strength">
+                    <div class="strength-title">
+                        Customer Orientation
+                    </div>
+                    <p class="strength-description">
+                        Approaches interactions with patience,
+                        attentiveness and an emphasis on
+                        understanding individual needs.
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- FOOTER -->
+
+        <footer class="footer">
+            <span>Resetnic Damian</span>
+            <span>Professional Curriculum Vitae</span>
+        </footer>
+
+    </main>
+
 </div>
+
+
+<!-- ACTIONS -->
+
+<div class="actions">
+
+    <button
+        class="action-button secondary"
+        onclick="window.location.href='mailto:damatan143@gmail.com'">
+        Contact
+    </button>
+
+    <button
+        class="action-button"
+        onclick="window.print()">
+        Download / Save as PDF ↗
+    </button>
+
+</div>
+
 </body>
 </html>
